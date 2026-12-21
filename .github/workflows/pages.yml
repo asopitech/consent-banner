@@ -33,7 +33,7 @@ jobs:
       # single orphan commit on the gh-pages branch; Pages serves that branch.
       - name: Publish to gh-pages branch
         env:
-          GH_TOKEN: ${ github.token }
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           touch dist/.nojekyll
